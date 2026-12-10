@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "banks": [
+    {
+      "bank_id": "example_bank_001",
+      "bank_name": "Example Bank",
+      "country": "Example Country",
+      "currency": "XXX",
+      "products": [
+        {
+          "product_name": "12-month fixed deposit",
+          "account_type": "fixed_deposit",
+          "interest_rate": null,
+          "effective_apy": null,
+          "rate_type": "fixed",
+          "term_months": 12,
+          "minimum_deposit": null,
+          "maximum_deposit": null,
+          "minimum_balance": null,
+          "compounding_frequency": "unknown",
+          "interest_payout": "at_maturity",
+          "early_withdrawal_allowed": null,
+          "early_withdrawal_penalty": null,
+          "account_fees": null,
+          "tax_withholding": null,
+          "foreigners_eligible": null,
+          "us_residents_eligible": null,
+          "passport_required": null,
+          "proof_of_address_required": null,
+          "local_tax_id_required": null,
+          "in_person_opening_required": null,
+          "international_wire_allowed": null,
+          "deposit_insurance": {
+            "agency": null,
+            "coverage_limit": null,
+            "coverage_currency": null
+          },
+          "source_url": null,
+          "source_date": null,
+          "last_verified": null,
+          "verification_status": "unverified"
+        }
+      ]
+    }
+  ]
+}
